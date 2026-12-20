@@ -1,0 +1,31 @@
+{
+  "name": "solid",
+  "displayName": "Solid",
+  "version": "1.0.0",
+  "description": "Design 3D-printable parts with Claude in Solid, a precise parametric modeler for Mac. Claude builds, edits, measures and checks real models in the Solid app on your Mac.",
+  "author": {
+    "name": "Uri Haramati",
+    "url": "https://solid.rodeo"
+  },
+  "homepage": "https://solid.rodeo/claude",
+  "repository": "https://github.com/uharamati/solid-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "3d",
+    "cad",
+    "3d-printing",
+    "modeling",
+    "parametric",
+    "mac"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://solid.rodeo/claude",
+  "supportUrl": "https://solid.rodeo/support",
+  "privacyPolicyUrl": "https://solid.rodeo/privacy",
+  "termsOfServiceUrl": "https://solid.rodeo/terms",
+  "network": {
+    "hosts": [
+      "127.0.0.1"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "solid",
+  "description": "Solid, the parametric 3D modeler for Mac, for Claude.",
+  "owner": {
+    "name": "Uri Haramati",
+    "url": "https://solid.rodeo"
+  },
+  "plugins": [
+    {
+      "name": "solid",
+      "source": "./",
+      "description": "Design 3D-printable parts with Claude in Solid for Mac."
+    }
+  ]
+}
