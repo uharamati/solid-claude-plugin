@@ -1,11 +1,11 @@
 ---
 name: solid-modeling
-description: Design, edit and check 3D models in Solid, the Mac parametric modeler (a bracket, enclosure, box, toy, figure, any part to 3D print). Use when someone asks to model, design or 3D print a part, or to change, measure or export a model open in Solid.
+description: Design, edit and check 3D models in Solid, the parametric modeler for Mac and Windows (a bracket, enclosure, box, toy, figure, any part to 3D print). Use when someone asks to model, design or 3D print a part, or to change, measure or export a model open in Solid.
 ---
 
 # Modeling in Solid
 
-Solid is a precise solid modeler on the person's Mac (millimetres, Z up). Its tools come from the `solid` server in this plugin. If they fail to connect, Solid is not installed or not open: tell the person to get it from https://solid.rodeo and open it once.
+Solid is a precise solid modeler on the person's computer (millimetres, Z up). Its tools come from the `solid` server in this plugin. If they fail to connect, Solid is not installed or not open: tell the person to get it from https://solid.rodeo and open it once.
 
 ## How to work
 

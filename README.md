@@ -1,6 +1,6 @@
 # Solid for Claude
 
-Design real, 3D-printable parts by talking to Claude. This plugin connects Claude to [Solid](https://solid.rodeo), a precise parametric modeler for Mac, so Claude can build, edit, measure and check models in the Solid app on your Mac while you watch.
+Design real, 3D-printable parts by talking to Claude. This plugin connects Claude to [Solid](https://solid.rodeo), a precise parametric modeler for Mac and Windows, so Claude can build, edit, measure and check models in the Solid app on your computer while you watch.
 
 ## What you get
 
@@ -9,12 +9,12 @@ Design real, 3D-printable parts by talking to Claude. This plugin connects Claud
 
 ## Requirements
 
-- A Mac with [Solid](https://solid.rodeo) installed and opened once.
-- Claude Code, or Claude Cowork running on your Mac. Claude chat on the web cannot reach apps on your computer.
+- A Mac or Windows PC with [Solid](https://solid.rodeo) installed and opened once.
+- Claude Code, or Claude Cowork running on your computer. Claude chat on the web cannot reach apps on your computer.
 
 ## Privacy
 
-Everything runs on your Mac. The plugin starts the command line tool inside the Solid app and talks to it directly; it sends nothing to Solid's servers. See the [privacy policy](https://solid.rodeo/privacy).
+Everything runs on your computer. The plugin starts the command line tool inside the Solid app and talks to it directly; it sends nothing to Solid's servers. See the [privacy policy](https://solid.rodeo/privacy).
 
 ## Install
 

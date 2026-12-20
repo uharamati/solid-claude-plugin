@@ -5,7 +5,7 @@ description: Make a Solid app, a parametric part maker that appears in Solid's A
 
 # Solid apps
 
-Solid is a solid modeler for 3D printing on this Mac. A Solid app is one JavaScript file, named `<id>.solidapp`, in Solid's Apps folder. It shows up in Solid's Apps gallery (Add App) with a native options panel and a live preview.
+Solid is a solid modeler for 3D printing on Mac and Windows. A Solid app is one JavaScript file, named `<id>.solidapp`, in Solid's Apps folder. It shows up in Solid's Apps gallery (Add App) with a native options panel and a live preview.
 
 ## With the Solid tools (app_guide, save_app, test_app)
 
@@ -15,8 +15,8 @@ Solid is a solid modeler for 3D printing on this Mac. A Solid app is one JavaScr
 
 ## Without the tools
 
-Read the guide with `"/Applications/Solid.app/Contents/Helpers/solid" app guide`, write the file to the Apps folder it names, and check it with
-`"/Applications/Solid.app/Contents/Helpers/solid" app check <file.solidapp> --sweep --out /tmp/sheet.png`, then look at the sheet. Solid picks the file up by itself.
+Solid's command line tool is `/Applications/Solid.app/Contents/Helpers/solid` on a Mac and `%LOCALAPPDATA%\Solid\current\native\solid.exe` on Windows. Read the guide with `<solid> app guide`, write the file to the Apps folder it names, and check it with
+`<solid> app check <file.solidapp> --sweep --out <folder>/sheet.png`, then look at the sheet. Solid picks the file up by itself.
 
 ## What matters most
 

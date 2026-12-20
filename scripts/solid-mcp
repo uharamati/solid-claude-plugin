@@ -1,10 +1,13 @@
 #!/bin/sh
 # Starts Solid's tools for Claude. Solid runs on this Mac; nothing is sent anywhere else.
 # Finds the installed Solid app and runs its command line tool in MCP mode.
+# On Windows, Claude starts solid-mcp.cmd next to this file instead; this script covers Git Bash too.
 for app in "/Applications/Solid.app" "$HOME/Applications/Solid.app"; do
   if [ -x "$app/Contents/Helpers/solid" ]; then exec "$app/Contents/Helpers/solid" mcp "$@"; fi
 done
 app=$(mdfind "kMDItemCFBundleIdentifier == 'com.uriharamati.Solid'" 2>/dev/null | head -n 1)
 if [ -n "$app" ] && [ -x "$app/Contents/Helpers/solid" ]; then exec "$app/Contents/Helpers/solid" mcp "$@"; fi
-echo "Solid is not installed on this Mac. Get it at https://solid.rodeo, open it once, then restart Claude." >&2
+# Windows, when this runs under Git Bash.
+if [ -n "$LOCALAPPDATA" ] && [ -x "$LOCALAPPDATA/Solid/current/native/solid.exe" ]; then exec "$LOCALAPPDATA/Solid/current/native/solid.exe" mcp "$@"; fi
+echo "Solid is not installed on this computer. Get it at https://solid.rodeo, open it once, then restart Claude." >&2
 exit 1
